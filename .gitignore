@@ -1,0 +1,25 @@
+# Cargo build artifacts
+/target/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated output / test artifacts
+*.stl
+*.obj
+*.sl1
+*.msla
+*.goo
+*.ctb
+*.png
+*.svg
+*.csv
+*.json

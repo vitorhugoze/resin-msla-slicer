@@ -1,0 +1,14 @@
+[package]
+name = "resin-msla-slicer"
+version = "0.1.0"
+edition = "2021"
+description = "Base geometric slicer, voxel hollower, support generator, and raster encoder for Resin MSLA / DLP 3D printing."
+license = "MIT"
+
+[lib]
+name = "resin_msla_slicer"
+path = "src/lib.rs"
+
+[[bin]]
+name = "resin-slice"
+path = "src/main.rs"
